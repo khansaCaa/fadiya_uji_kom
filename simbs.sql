@@ -1,0 +1,28 @@
+USE simbs;
+
+-- TABEL USER
+CREATE TABLE users (
+  id INT AUTO_INCREMENT PRIMARY KEY,
+  username VARCHAR(100),
+  password VARCHAR(255)
+);
+
+-- TABEL KATEGORI
+CREATE TABLE kategori (
+  id INT AUTO_INCREMENT PRIMARY KEY,
+  nama VARCHAR(150) NOT NULL
+);
+
+-- TABEL BUKU / PRODUK
+CREATE TABLE buku (
+  id INT AUTO_INCREMENT PRIMARY KEY,
+  judul VARCHAR(200) NOT NULL,
+  pengarang VARCHAR(150),
+  penerbit VARCHAR(150),
+  tahun INT,
+  stok INT DEFAULT 0,
+  kategori VARCHAR(200),
+  gambar VARCHAR(255),
+  deskripsi TEXT,
+  tanggal_input TIMESTAMP DEFAULT CURRENT_TIMESTAMP
+);
